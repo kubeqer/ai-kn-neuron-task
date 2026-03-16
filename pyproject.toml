@@ -1,0 +1,13 @@
+[project]
+name = "ai-kn-neuron-task"
+version = "0.1.0"
+readme = "README.md"
+requires-python = "==3.12.*"
+dependencies = [
+    "pandas==3.0.1",
+    "pytorch-lightning==2.6.1",
+    "scikit-learn==1.8.0",
+    "setuptools==81.0.0",
+    "tensorboard==2.20.0",
+    "torch==2.10.0",
+]
